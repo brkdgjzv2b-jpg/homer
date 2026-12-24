@@ -3,9 +3,6 @@ title: "Homer Theme"
 subtitle: "Walkx"
 logo: "logo.png"
 
-header: false
-footer: '<p>Theme made with <span class="has-text-danger">❤️</span> by <a href="https://github.com/WalkxCode">Walkx</a></p>' # Set false if you want to hide it.
-
 stylesheet:
   - "assets/custom.css"
 
@@ -42,24 +39,44 @@ colors:
     background-image: "../assets/wallpaper.jpeg"
 
 services:
-  - name: "//GitHub"
+  - name: "//Okosotthon"
     icon: "fas fa-github"
     items:
-      - name: "Homer Theme"
-        logo: "assets/tools/walkx.png" # Change github.png to the name of your own custom icon!
-        subtitle: "The official Homer Theme github!"
-        tag: "github"
-        tagstyle: "is-primary" # This will display the is-primary color! Try changing it to; is-link, is-info, is-success, is-warning or is-danger!
-        url: "https://github.com/WalkxCode/Homer-Theme"
+      - name: "Home Assistant"
+        logo: "assets/tools/servers.png" # Change github.png to the name of your own custom icon!
+        subtitle: "Otthon kezelése!"
+        url: "https://home.okosrendszer.eu"
         target: "_blank"
 
-  - name: "//Reddit"
-    icon: "fas fa-reddit"
+  - name: "//Média"
+    icon: "fas fa-video"
     items:
-      - name: "The original reddit post!"
-        logo: "assets/tools/reddit.png"
-        subtitle: "Yes... this is Homer."
-        tag: "reddit"
+      - name: "Jellyfin"
+        logo: "assets/tools/video.png"
+        subtitle: "Film nézés."
+        tag: "jellyfin"
         tagstyle: "is-info"
-        url: "https://www.reddit.com/r/selfhosted/comments/q9e82c/yes_this_is_homer_yes_i_spent_2_hours_customizing/"
+        url: "https://film.okosrendszer.eu"
+        target: "_blank"
+
+  - name: "//Média"
+    icon: "fas fa-torrent"
+    items:
+      - name: "Torrent 1"
+        logo: "assets/tools/torrent.png"
+        subtitle: "Torrentezés."
+        tag: "torrent"
+        tagstyle: "is-info"
+        url: "https://torrent.okosrendszer.eu"
+        target: "_blank"
+
+  - name: "//Média"
+    icon: "fas fa-torrent"
+    items:
+      - name: "Torrent 2"
+        logo: "assets/tools/torrent.png"
+        subtitle: "Torrentezés."
+        tag: "torrent"
+        tagstyle: "is-info"
+        url: "https://torrent2.okosrendszer.eu"
         target: "_blank"
